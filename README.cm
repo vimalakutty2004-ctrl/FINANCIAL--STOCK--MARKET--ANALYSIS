@@ -1,0 +1,147 @@
+# Financial Stock Market Analysis
+
+## Project Overview
+Financial Stock Market Analysis is a Python-based web application designed to analyze historical stock market data. It helps users monitor stock prices, trading volume, returns, moving averages, and market trends through an interactive dashboard.
+
+## Project Objectives
+- Analyze historical stock market data.
+- Track Open, High, Low, and Close prices.
+- Calculate stock returns and moving averages.
+- Identify Uptrend and Downtrend patterns.
+- Visualize stock performance using interactive charts.
+- Store and manage stock records using MySQL.
+
+## Technologies Used
+
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Backend | FastAPI |
+| Frontend | HTML, CSS, JavaScript |
+| Database | MySQL |
+| Data Analysis | Pandas, NumPy |
+| Data Visualization | Plotly |
+| Stock Data Source | Yahoo Finance (yfinance) |
+
+## Key Features
+
+1. **Stock Search** – Search stocks using company names or stock symbols.
+2. **Stock Analysis** – Analyze Open, High, Low, Close, Volume, Returns, and Moving Averages.
+3. **Trend Analysis** – Identify stock price trends.
+4. **Interactive Dashboard** – Display stock information through interactive charts.
+5. **Watchlist Management** – Add, view, and remove stocks from the watchlist.
+6. **Automatic Refresh** – Periodically fetch the latest available stock data.
+7. **Manual Refresh** – Update stock information manually.
+8. **Data Management** – Add, edit, and delete stock records.
+9. **MySQL Database** – Store and manage historical stock market data.
+
+## Project Structure
+
+```text
+REAL_TIME_STOCK_MARKET_ANALYSIS/
+│
+├── backend/
+│   ├── stock.py
+│   ├── analysis.py
+│   ├── charts.py
+│   ├── database.py
+│   ├── watchlist.py
+│   ├── auto_refresh.py
+│   ├── company_search.py
+│   └── data_management.py
+│
+├── frontend/
+│   └── index.html
+│
+├── main.py
+└── README.md
+```
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/vimalakutty2004-ctrl/FINANCIAL--STOCK--MARKET--ANALYSIS.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd FINANCIAL--STOCK--MARKET--ANALYSIS
+```
+
+### 3. Install Required Libraries
+
+```bash
+pip install fastapi uvicorn yfinance plotly sqlalchemy pymysql pandas numpy python-dotenv
+```
+
+### 4. Configure MySQL Database
+
+Create a MySQL database named:
+
+```sql
+CREATE DATABASE stock_market_db;
+```
+
+Configure your database connection details in the project configuration.
+
+### 5. Run the Application
+
+```bash
+uvicorn main:app --reload
+```
+
+### 6. Open the Dashboard
+
+```text
+http://127.0.0.1:8000/
+```
+
+API Documentation:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+## Dashboard Modules
+
+- Stock Search
+- Stock Details
+- Stock Analysis
+- Interactive Charts
+- Watchlist
+- Manual Refresh
+- Automatic Refresh
+- Edit and Manage Stock Data
+
+## Data Analysis
+
+The project analyzes the following stock market parameters:
+
+- Open Price
+- High Price
+- Low Price
+- Close Price
+- Trading Volume
+- Daily Returns
+- Moving Average
+- Trend Analysis
+
+## Future Enhancements
+
+- Integration with a dedicated real-time market data API.
+- Advanced financial performance analysis.
+- Cloud deployment.
+- Additional stock market visualization features.
+
+## Author
+
+**Vimala S**
+
+B.Sc. Computer Science | 2026
+
+## Disclaimer
+
+Stock data is retrieved through Yahoo Finance using yfinance. Data availability and update frequency depend on the source and may be delayed. This application is intended for educational and analytical purposes only.
